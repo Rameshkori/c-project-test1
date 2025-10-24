@@ -1,3 +1,9 @@
 pipeline {
-
+agent any;
+stages {
+stageb('BUILD') {
+steps {
+echo "this is stage"
 }
+}
+}}
